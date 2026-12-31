@@ -1,0 +1,28 @@
+{
+  "id": "garden",
+  "order": 6,
+  "name": "Garden",
+  "mode": "light",
+  "motif": "leaves",
+  "heading": "serif",
+  "meter": "tube",
+  "words": {
+    "morning": "Today in the garden",
+    "night": "Water the day",
+    "nudge": "Something needs sun",
+    "weekly": "What grew this week",
+    "signoff": "Rest is part of growing.",
+    "praise": "It's growing"
+  },
+  "colors": {
+    "page": "#dbe8d3",
+    "page_ink": "#1f3a26",
+    "paper": "#fbfdf8",
+    "raised": "#f0f6ea",
+    "ink": "#1c2b20",
+    "muted": "#56685a",
+    "line": "#d5e1ce",
+    "accent": "#2c6b3f",
+    "on_accent": "#ffffff"
+  }
+}

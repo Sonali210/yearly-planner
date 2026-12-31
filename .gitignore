@@ -1,0 +1,5 @@
+# Everything personal lives in data/ and must never be committed
+data/
+__pycache__/
+*.pyc
+.DS_Store

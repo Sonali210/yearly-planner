@@ -1,0 +1,68 @@
+name: Tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  planner:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+        python: ["3.8", "3.11", "3.14"]
+        exclude:
+          - {os: macos-latest, python: "3.8"}  # never made for current Macs
+          - {os: ubuntu-latest, python: "3.8"}  # nor for the newest Linux, so an older one is used below
+        include:
+          - {os: macos-latest, python: "3.9"}
+          - {os: ubuntu-22.04, python: "3.8"}
+    name: ${{ matrix.os }}, Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Use a time zone the calendar tests know (Windows)
+        if: runner.os == 'Windows'
+        run: tzutil /s "India Standard Time"
+      - name: Logic
+        run: python -W error::ResourceWarning -m unittest discover tests -v
+      - name: A new person's first run, in a real browser
+        if: ${{ !cancelled() }}
+        run: python tests/first_run.py --browser
+  windows-command:
+    name: The README command in Windows PowerShell
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - name: Clone and start
+        shell: powershell
+        run: |
+          $ErrorActionPreference = "Continue"
+          $job = Start-Job { Set-Location $using:env:RUNNER_TEMP; git clone -q -b $using:env:GITHUB_REF_NAME https://github.com/$using:env:GITHUB_REPOSITORY; cd yearly-planner; py planner.py --name "Asha" --no-open }
+          for ($i = 0; $i -lt 40; $i++) { Start-Sleep 2; try { $s = Invoke-RestMethod http://localhost:2027/api/state; break } catch {} }
+          Receive-Job $job
+          if ($s.settings.name -ne "Asha") { throw "The planner didn't start" }
+          "Started for " + $s.settings.name
+  docker:
+    name: The web version in Docker
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t planner .
+      - name: Refuses to start without a password
+        run: docker run --rm planner 2>&1 | grep "set PLANNER_PASSWORD"
+      - name: Starts, asks for the password and keeps its data
+        run: |
+          docker run -d --name planner -p 2027:2027 -v planner:/app/data -e PLANNER_PASSWORD=correct-horse planner
+          sleep 4
+          test "$(curl -s -o /dev/null -w '%{http_code}' localhost:2027/api/state)" = 401
+          curl -s -c jar -d password=correct-horse localhost:2027/login
+          curl -s -b jar -H 'Content-Type: application/json' -d '{"name":"Asha"}' localhost:2027/api/settings > /dev/null
+          docker restart planner; sleep 4
+          curl -s -c jar -d password=correct-horse localhost:2027/login
+          curl -s -b jar localhost:2027/api/state | grep -q '"name": "Asha"'

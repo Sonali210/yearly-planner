@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planner</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="scenery" aria-hidden="true"></div>
+<div id="book">
+  <header id="top"></header>
+  <nav id="areas" aria-label="Areas of life"></nav>
+  <main id="main" tabindex="-1"><p>Opening your planner…</p></main>
+</div>
+<div id="timer" role="region" aria-label="Timer" hidden></div>
+<div id="tip" role="tooltip" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"></dialog>
+<script src="app.js"></script>
+</body>
+</html>

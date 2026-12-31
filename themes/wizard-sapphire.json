@@ -1,0 +1,28 @@
+{
+  "id": "wizard-sapphire",
+  "order": 3,
+  "name": "Sapphire & bronze house",
+  "mode": "light",
+  "motif": "candles",
+  "heading": "fell",
+  "meter": "hourglass",
+  "words": {
+    "morning": "Today's lessons",
+    "night": "The day's last spell",
+    "nudge": "An owl for you",
+    "weekly": "House points this week",
+    "signoff": "Mischief managed. Sleep well.",
+    "praise": "Points to your house"
+  },
+  "colors": {
+    "page": "#101c3a",
+    "page_ink": "#e6d3b8",
+    "accent": "#234a8f",
+    "on_accent": "#f6f1e6",
+    "paper": "#f4ead2",
+    "raised": "#fbf5e6",
+    "ink": "#2a1c12",
+    "muted": "#6b5540",
+    "line": "#dccba6"
+  }
+}

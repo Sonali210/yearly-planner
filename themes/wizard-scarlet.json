@@ -1,0 +1,28 @@
+{
+  "id": "wizard-scarlet",
+  "order": 1,
+  "name": "Scarlet & gold house",
+  "mode": "light",
+  "motif": "candles",
+  "heading": "fell",
+  "meter": "hourglass",
+  "words": {
+    "morning": "Today's lessons",
+    "night": "The day's last spell",
+    "nudge": "An owl for you",
+    "weekly": "House points this week",
+    "signoff": "Mischief managed. Sleep well.",
+    "praise": "Points to your house"
+  },
+  "colors": {
+    "page": "#2b0d12",
+    "page_ink": "#f3dfb6",
+    "accent": "#8c1c24",
+    "on_accent": "#fff3d6",
+    "paper": "#f4ead2",
+    "raised": "#fbf5e6",
+    "ink": "#2a1c12",
+    "muted": "#6b5540",
+    "line": "#dccba6"
+  }
+}

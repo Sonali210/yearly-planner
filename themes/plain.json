@@ -1,0 +1,28 @@
+{
+  "id": "plain",
+  "order": 8,
+  "name": "Plain & simple",
+  "mode": "light",
+  "motif": "none",
+  "heading": "sans",
+  "meter": "tube",
+  "words": {
+    "morning": "Today's plan",
+    "night": "Close the day",
+    "nudge": "A gentle nudge",
+    "weekly": "Your week",
+    "signoff": "That's all. Have a good one.",
+    "praise": "Nicely done"
+  },
+  "colors": {
+    "page": "#e8eaed",
+    "page_ink": "#1d2126",
+    "paper": "#ffffff",
+    "raised": "#f4f5f7",
+    "ink": "#1a1d21",
+    "muted": "#5b626b",
+    "line": "#dfe2e6",
+    "accent": "#2f4bc7",
+    "on_accent": "#ffffff"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "wizard-midnight",
+  "order": 5,
+  "name": "Forbidden library (dark)",
+  "mode": "dark",
+  "motif": "candles",
+  "heading": "fell",
+  "meter": "hourglass",
+  "words": {
+    "morning": "Today's lessons",
+    "night": "The day's last spell",
+    "nudge": "An owl for you",
+    "weekly": "House points this week",
+    "signoff": "Mischief managed. Sleep well.",
+    "praise": "Points to your house"
+  },
+  "colors": {
+    "page": "#0d0c15",
+    "page_ink": "#e2d3ae",
+    "paper": "#1b1a26",
+    "raised": "#262433",
+    "ink": "#efe6d0",
+    "muted": "#aca28f",
+    "line": "#3a3748",
+    "accent": "#d9ab4a",
+    "on_accent": "#1d1405"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "wizard-amber",
+  "order": 4,
+  "name": "Amber & black house",
+  "mode": "light",
+  "motif": "candles",
+  "heading": "fell",
+  "meter": "hourglass",
+  "words": {
+    "morning": "Today's lessons",
+    "night": "The day's last spell",
+    "nudge": "An owl for you",
+    "weekly": "House points this week",
+    "signoff": "Mischief managed. Sleep well.",
+    "praise": "Points to your house"
+  },
+  "colors": {
+    "page": "#1d1911",
+    "page_ink": "#f5d98a",
+    "accent": "#7d5600",
+    "on_accent": "#fff6dc",
+    "paper": "#f4ead2",
+    "raised": "#fbf5e6",
+    "ink": "#2a1c12",
+    "muted": "#6b5540",
+    "line": "#dccba6"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "deep-sea",
+  "order": 7,
+  "name": "Deep sea (dark)",
+  "mode": "dark",
+  "motif": "waves",
+  "heading": "sans",
+  "meter": "tube",
+  "words": {
+    "morning": "Today's tide",
+    "night": "Before the tide goes out",
+    "nudge": "A message in a bottle",
+    "weekly": "This week's current",
+    "signoff": "Smooth sailing.",
+    "praise": "Full sail"
+  },
+  "colors": {
+    "page": "#04141d",
+    "page_ink": "#cfe7ec",
+    "paper": "#0c2430",
+    "raised": "#143341",
+    "ink": "#e3f1f3",
+    "muted": "#9bb7bd",
+    "line": "#23475a",
+    "accent": "#5cc6c9",
+    "on_accent": "#04191d"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "soft-dawn",
+  "order": 5,
+  "name": "Soft dawn",
+  "mode": "light",
+  "motif": "none",
+  "heading": "serif",
+  "meter": "tube",
+  "words": {
+    "morning": "Today's habits",
+    "night": "Close the day",
+    "nudge": "A gentle nudge",
+    "weekly": "Your week from the top",
+    "signoff": "Rest well. The path will be there tomorrow.",
+    "praise": "One step higher"
+  },
+  "colors": {
+    "page": "#e4dff5",
+    "page_ink": "#232a55",
+    "paper": "#fbfaff",
+    "raised": "#f1effb",
+    "ink": "#232a4d",
+    "muted": "#585d80",
+    "line": "#dad8ee",
+    "accent": "#2f3870",
+    "on_accent": "#ffffff"
+  }
+}

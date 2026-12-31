@@ -1,0 +1,507 @@
+[
+ {
+  "id": "new-year",
+  "name": "New Year",
+  "greeting": "Happy New Year",
+  "line": "A whole book of blank pages, and the pen is yours.",
+  "motif": "fireworks",
+  "mode": "dark",
+  "dates": [],
+  "yearly": [
+   "12-31",
+   "01-01"
+  ],
+  "colors": {
+   "page": "#0b1030",
+   "page_ink": "#f7e3a8",
+   "paper": "#171b36",
+   "raised": "#222748",
+   "ink": "#f2ead9",
+   "muted": "#b3a994",
+   "line": "#363c62",
+   "accent": "#f0c04e",
+   "on_accent": "#1d1405"
+  }
+ },
+ {
+  "id": "sankranti",
+  "name": "Makar Sankranti & Pongal",
+  "greeting": "Happy Sankranti",
+  "line": "The days get longer from here. Let something fly.",
+  "motif": "kites",
+  "mode": "light",
+  "dates": [
+   [
+    "2027-01-14",
+    "2027-01-15"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#1766a3",
+   "page_ink": "#fff6df",
+   "paper": "#fffaf2",
+   "raised": "#f8eedf",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#b3470b",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "republic-day",
+  "name": "Republic Day",
+  "greeting": "Happy Republic Day",
+  "line": "Freedom is also a morning you planned yourself.",
+  "motif": "bunting",
+  "mode": "light",
+  "dates": [],
+  "yearly": [
+   "01-26"
+  ],
+  "colors": {
+   "page": "#123a6b",
+   "page_ink": "#ffffff",
+   "paper": "#ffffff",
+   "raised": "#f3f6f2",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#0f6b35",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "valentines",
+  "name": "Valentine's Day",
+  "greeting": "Happy Valentine's Day",
+  "line": "Save some of the love for yourself.",
+  "motif": "hearts",
+  "mode": "light",
+  "dates": [],
+  "yearly": [
+   "02-14"
+  ],
+  "colors": {
+   "page": "#7d1238",
+   "page_ink": "#ffe3ea",
+   "paper": "#fff8f9",
+   "raised": "#fdeaef",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#b01c4f",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "eid",
+  "name": "Eid al-Fitr",
+  "greeting": "Eid Mubarak",
+  "line": "May today be full of people you love.",
+  "motif": "crescents",
+  "mode": "dark",
+  "dates": [
+   [
+    "2027-03-10",
+    "2027-03-11"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#062a26",
+   "page_ink": "#f3e2ae",
+   "paper": "#0f3530",
+   "raised": "#17443e",
+   "ink": "#f2ead9",
+   "muted": "#b3a994",
+   "line": "#2a5a53",
+   "accent": "#e2bd5c",
+   "on_accent": "#1d1405"
+  }
+ },
+ {
+  "id": "holi",
+  "name": "Holi",
+  "greeting": "Happy Holi",
+  "line": "Be a little messy and very colourful.",
+  "motif": "splashes",
+  "mode": "light",
+  "dates": [
+   [
+    "2027-03-21",
+    "2027-03-23"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#5b1a86",
+   "page_ink": "#fff2fb",
+   "paper": "#fffdf9",
+   "raised": "#fbeff8",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#b3167a",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "easter",
+  "name": "Easter",
+  "greeting": "Happy Easter",
+  "line": "A good day for fresh starts.",
+  "motif": "garland",
+  "mode": "light",
+  "dates": [
+   [
+    "2027-03-28",
+    "2027-03-28"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#3e6b4a",
+   "page_ink": "#fffbe6",
+   "paper": "#fffef7",
+   "raised": "#f3f6e6",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#2f6b45",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "ugadi",
+  "name": "Ugadi & Gudi Padwa",
+  "greeting": "Happy Ugadi",
+  "line": "Another new year, in case the first one got away.",
+  "motif": "garland",
+  "mode": "light",
+  "dates": [
+   [
+    "2027-04-07",
+    "2027-04-07"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#1d5a34",
+   "page_ink": "#fff3c4",
+   "paper": "#fffaf2",
+   "raised": "#f8eedf",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#9a5200",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "eid-al-adha",
+  "name": "Eid al-Adha",
+  "greeting": "Eid Mubarak",
+  "line": "May today be generous to you.",
+  "motif": "crescents",
+  "mode": "dark",
+  "dates": [
+   [
+    "2027-05-17",
+    "2027-05-17"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#062a26",
+   "page_ink": "#f3e2ae",
+   "paper": "#0f3530",
+   "raised": "#17443e",
+   "ink": "#f2ead9",
+   "muted": "#b3a994",
+   "line": "#2a5a53",
+   "accent": "#e2bd5c",
+   "on_accent": "#1d1405"
+  }
+ },
+ {
+  "id": "independence-day",
+  "name": "Independence Day",
+  "greeting": "Happy Independence Day",
+  "line": "Do one thing today that is entirely your choice.",
+  "motif": "bunting",
+  "mode": "light",
+  "dates": [],
+  "yearly": [
+   "08-15"
+  ],
+  "colors": {
+   "page": "#123a6b",
+   "page_ink": "#ffffff",
+   "paper": "#ffffff",
+   "raised": "#f3f6f2",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#0f6b35",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "raksha-bandhan",
+  "name": "Raksha Bandhan",
+  "greeting": "Happy Raksha Bandhan",
+  "line": "Call the person who has always been on your side.",
+  "motif": "garland",
+  "mode": "light",
+  "dates": [
+   [
+    "2027-08-17",
+    "2027-08-17"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#7a1f1f",
+   "page_ink": "#ffe9b8",
+   "paper": "#fffaf2",
+   "raised": "#f8eedf",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#a3271d",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "janmashtami",
+  "name": "Janmashtami",
+  "greeting": "Happy Janmashtami",
+  "line": "A little mischief is allowed.",
+  "motif": "feathers",
+  "mode": "light",
+  "dates": [
+   [
+    "2027-08-24",
+    "2027-08-25"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#0c3d5c",
+   "page_ink": "#ffe9a8",
+   "paper": "#fffaf2",
+   "raised": "#f8eedf",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#0b6470",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "ganesh",
+  "name": "Ganesh Chaturthi",
+  "greeting": "Happy Ganesh Chaturthi",
+  "line": "A good day to begin something.",
+  "motif": "garland",
+  "mode": "light",
+  "dates": [
+   [
+    "2027-09-04",
+    "2027-09-05"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#8c2f0b",
+   "page_ink": "#fff0c9",
+   "paper": "#fffaf2",
+   "raised": "#f8eedf",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#a83a00",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "onam",
+  "name": "Onam",
+  "greeting": "Happy Onam",
+  "line": "May your table be full.",
+  "motif": "garland",
+  "mode": "light",
+  "dates": [
+   [
+    "2027-09-11",
+    "2027-09-13"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#20552a",
+   "page_ink": "#fff3c0",
+   "paper": "#fffaf2",
+   "raised": "#f8eedf",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#8a5a00",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "navratri",
+  "name": "Navratri",
+  "greeting": "Happy Navratri",
+  "line": "Nine nights, so pace your dancing.",
+  "motif": "garland",
+  "mode": "light",
+  "dates": [
+   [
+    "2027-09-30",
+    "2027-10-08"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#6d1145",
+   "page_ink": "#ffe6b0",
+   "paper": "#fffaf2",
+   "raised": "#f8eedf",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#a5165a",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "dussehra",
+  "name": "Dussehra",
+  "greeting": "Happy Dussehra",
+  "line": "Pick one bad habit and let it burn.",
+  "motif": "garland",
+  "mode": "light",
+  "dates": [
+   [
+    "2027-10-09",
+    "2027-10-10"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#7c2608",
+   "page_ink": "#ffeab8",
+   "paper": "#fffaf2",
+   "raised": "#f8eedf",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#a33c00",
+   "on_accent": "#ffffff"
+  }
+ },
+ {
+  "id": "diwali",
+  "name": "Diwali",
+  "greeting": "Happy Diwali",
+  "line": "May this year light up the corners you've been avoiding.",
+  "motif": "diyas",
+  "mode": "dark",
+  "dates": [
+   [
+    "2027-10-28",
+    "2027-10-30"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#1c0b2b",
+   "page_ink": "#ffdf9a",
+   "paper": "#29163a",
+   "raised": "#36204a",
+   "ink": "#f2ead9",
+   "muted": "#b3a994",
+   "line": "#4c3563",
+   "accent": "#f2b33d",
+   "on_accent": "#1d1405"
+  }
+ },
+ {
+  "id": "halloween",
+  "name": "Halloween",
+  "greeting": "Happy Halloween",
+  "line": "Face one small scary thing on the list.",
+  "motif": "pumpkins",
+  "mode": "dark",
+  "dates": [],
+  "yearly": [
+   "10-31"
+  ],
+  "colors": {
+   "page": "#120c18",
+   "page_ink": "#ffc98a",
+   "paper": "#1f1728",
+   "raised": "#2b2137",
+   "ink": "#f2ead9",
+   "muted": "#b3a994",
+   "line": "#43364f",
+   "accent": "#f08a34",
+   "on_accent": "#1d1005"
+  }
+ },
+ {
+  "id": "gurpurab",
+  "name": "Guru Nanak Jayanti",
+  "greeting": "Happy Gurpurab",
+  "line": "Share something today.",
+  "motif": "diyas",
+  "mode": "dark",
+  "dates": [
+   [
+    "2027-11-14",
+    "2027-11-14"
+   ]
+  ],
+  "yearly": [],
+  "colors": {
+   "page": "#0d1a3a",
+   "page_ink": "#ffe3a0",
+   "paper": "#182648",
+   "raised": "#22325a",
+   "ink": "#f2ead9",
+   "muted": "#b3a994",
+   "line": "#374a78",
+   "accent": "#efb546",
+   "on_accent": "#1d1405"
+  }
+ },
+ {
+  "id": "christmas",
+  "name": "Christmas",
+  "greeting": "Merry Christmas",
+  "line": "Close the laptop and pass the cake.",
+  "motif": "baubles",
+  "mode": "light",
+  "dates": [],
+  "yearly": [
+   "12-24",
+   "12-25",
+   "12-26"
+  ],
+  "colors": {
+   "page": "#113d2a",
+   "page_ink": "#fff4dc",
+   "paper": "#fffaf2",
+   "raised": "#f8eedf",
+   "ink": "#2a1c12",
+   "muted": "#6b5540",
+   "line": "#e6d8c2",
+   "accent": "#a11d27",
+   "on_accent": "#ffffff"
+  }
+ }
+]
